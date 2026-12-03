@@ -29,18 +29,31 @@ void small_factorial() {
     (void)result;
 }
 
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int cedar_haven();
-extern "C" void misty_summit();
-extern "C" void bright_quartz();
-extern "C" void serene_maple();
+extern "C" void cedar_orbit();
+extern "C" void prime_harbor();
 
 int main() {
     absolute_diff();
     balanced_sum();
     is_prime();
     small_factorial();
-    misty_summit();
-    bright_quartz();
-    serene_maple();
+    integer_sqrt();
+    shift_left();
+    cedar_orbit();
+    prime_harbor();
     return cedar_haven();
 }
