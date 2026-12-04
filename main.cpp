@@ -29,13 +29,6 @@ void small_factorial() {
     (void)result;
 }
 
-void integer_sqrt() {
-    int n = 50;
-    int root = 0;
-    while ((root + 1) * (root + 1) <= n) root += 1;
-    (void)root;
-}
-
 void shift_left() {
     unsigned int n = 7u;
     unsigned int shifted = n << 4;
@@ -43,17 +36,16 @@ void shift_left() {
 }
 
 extern "C" int cedar_haven();
-extern "C" void cedar_orbit();
-extern "C" void prime_harbor();
+extern "C" void lunar_thicket();
+extern "C" void hidden_boulder();
 
 int main() {
     absolute_diff();
     balanced_sum();
     is_prime();
     small_factorial();
-    integer_sqrt();
     shift_left();
-    cedar_orbit();
-    prime_harbor();
+    lunar_thicket();
+    hidden_boulder();
     return cedar_haven();
 }
